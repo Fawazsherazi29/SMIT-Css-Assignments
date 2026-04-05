@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(143, 149, 154);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+.firstpost {
+    height: 1300px;
+    width: 70%;
+    background-color: white;
+    margin: auto;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+.secondpost {
+    height: 1300px;
+    width: 70%;
+    background-color: white;
+    margin: auto;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+.thirdpost {
+    height: 1300px;
+    width: 70%;
+    background-color: white;
+    margin: auto;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+.profile {
+    display: flex;
+    flex-direction: row;
+}
+
+.profile img {
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 75px;
+    width: 75px;
+    border-radius: 50px;
+}
+
+.name {
+    text-align: start;
+    margin-top: 39px;
+    margin-left: 25px;
+}
+
+.content {
+    margin-left: 22px;
+    margin-top: 20px;
+    line-height: 45px;
+}
+
+.content h5 {
+    font-size: 18px;
+    font-weight: lighter;
+
+}
+
+#main {
+    width: 98%;
+}
+
+.boostarea {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.boostarea p {
+    color: blue;
+    font-weight: bold;
+    padding-left: 22px;
+    padding-top: 15px;
+}
+
+.boostarea button {
+    margin-top: 5px;
+    margin-right: 22px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+    width: 100px;
+    border: none;
+}
+
+.likecount {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    padding-left: 22px;
+    padding-right: 22px;
+}
+
+.likecount img {
+    height: 22px;
+    width: 22px;
+}
+
+.likecount p {
+    display: inline-block;
+}
+
+.likes {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.heart {
+    margin-left: -100px;
+}
+
+.heart img {
+    height: 35px;
+    width: 35px;
+}
+
+.comments img {
+    height: 35px;
+    width: 35px;
+}
+
+.share {
+    margin-right: -100px;
+}
+
+.share img {
+    height: 35px;
+    width: 35px;
+}
+
+.likes span {
+    margin-bottom: 25px;
+}
+
+.commentsarea {
+    margin-top: 20px;
+    margin-left: 22px;
+    display: flex;
+}
+
+.commentsarea img {
+    height: 55px;
+    width: 55px;
+    border-radius: 100px;
+}
+
+.commentsarea div {
+    margin-left: 10px;
+    padding-left: 12px;
+    background-color: rgb(222, 220, 217);
+    width: 1080px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 50px;
+}

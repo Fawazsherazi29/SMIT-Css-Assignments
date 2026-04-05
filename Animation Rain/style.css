@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pappa{
+    background-image: url(/assets/weather.jpg);
+    height: 100vh;
+    width: 100vw;
+    
+}
+
+.Box {
+    display: flex;
+}
+.Box3 {
+    display: flex;
+}
+.Box5  {
+    display: flex;
+}
+.Box2 {
+    display: flex;
+    margin-left: 25px;
+}
+.Box4 {
+    display: flex;
+    margin-left: 25px;
+}
+.Box6 {
+    display: flex;
+    margin-left: 50px;
+}
+
+.ball {
+ transform: translateY(50px);
+ animation: rain 1.2s 0.5s infinite linear;
+ opacity: 50%;
+}
+.balli {
+ transform: translateY(50px);
+ animation: rain 1.1s 0.2s infinite linear;
+ opacity: 50%;
+}
+.ballo {
+ transform: translateY(50px);
+ animation: rain 1s 0.5s infinite linear;
+ opacity: 50%;
+}
+.ballu {
+ transform: translateY(50px);
+ animation: rain 1s infinite linear;
+ opacity: 50%;
+}
+.balln {
+ transform: translateY(50px);
+ animation: rain 1s infinite linear;
+ opacity: 50%;
+}
+.ballp {
+ transform: translateY(50px);
+ animation: rain 1s 0.3s infinite linear;
+ opacity: 50%;
+}
+
+@keyframes rain {
+    0% {
+        transform: translateY(50px);
+    }
+    100% {
+        transform: translateY(600px);
+    }
+}
